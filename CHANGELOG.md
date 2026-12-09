@@ -1,5 +1,21 @@
 # GritBase Desktop - historial de versiones
 
+## 0.5.10 - 2026-12-09
+
+- Personal: cada persona nueva recibe una invitación a su correo y crea su propia contraseña.
+- Pagos: si reembolsas un pago antiguo, la membresía del cliente queda anulada.
+- Mi cuenta: para cambiar tu correo ahora escribes un código que llega al correo nuevo.
+- Clientes: cada persona aparece con el color de su estado, la foto más grande y la fecha de vencimiento, y caben más en la pantalla.
+- Ajustes: nuevo modo daltonismo, que cambia los colores de la lista de clientes y agrega un ícono a cada estado.
+- App del celular: en la barra de abajo ya no se cortan los nombres; ahora dicen "Nuevo" y "Avisos".
+- Pagos: los mensajes de la factura electrónica salen con tildes.
+- App del celular: al abrirla sin haber iniciado sesión, entra directo a la pantalla de ingreso.
+- Avisos: los correos tienen un diseño nuevo, con tu color en el botón y la fecha de vencimiento en grande en los recordatorios.
+- Pagos: el recibo por correo muestra en grande cuánto se pagó.
+
+Commit fuente: be0b7abc5309905293fabd5ad518e273f67d6750
+
+
 ## 0.5.7 - 2026-11-18
 
 - En celulares y computadores sencillos, el ejercicio en 3D se mueve más liviano y gasta menos batería.
