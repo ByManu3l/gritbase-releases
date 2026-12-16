@@ -1,5 +1,21 @@
 # GritBase Desktop - historial de versiones
 
+## 0.5.12 - 2026-12-16
+
+- Pagos: Te recordamos los cobros que dejaste pendientes.
+- Asistencia: El QR de la entrada ya no sale vencido por la hora del equipo.
+- Pagos: Pagos abre aunque el internet no responda.
+- Pagos: Un pago pendiente suma el día que lo confirmas.
+- Inicio: Novedades ahora está solo en los tres puntos.
+- Toda la app: Las novedades quedan guardadas.
+- Tu cuenta: "Olvidé mi contraseña" con correo repetido.
+- Clientes: Enviar acceso a quien nunca ha entrado.
+- Clientes: Crear un cliente va paso a paso.
+- Pagos: Pases y entrenamientos cobrados otro día.
+
+Commit fuente: b0d66dc0c5704112571492df038ad10652b5e351
+
+
 ## 0.5.10 - 2026-12-09
 
 - Personal: cada persona nueva recibe una invitación a su correo y crea su propia contraseña.
