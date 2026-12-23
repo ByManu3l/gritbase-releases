@@ -1,5 +1,14 @@
 # GritBase Desktop - historial de versiones
 
+## 0.5.15 - 2026-12-23
+
+- Pagos: El reembolso avisa si no pudo quitar los días.
+- Pagos: Un aviso si el pago quedó sin confirmar.
+- Toda la app: El Historial cuenta los cambios con frases claras.
+
+Commit fuente: b8a53d3e0da785a4f7ccc4f1e210e3555362079e
+
+
 ## 0.5.13 - 2026-12-23
 
 - Rutinas: Los ejercicios de la biblioteca se ven en video.

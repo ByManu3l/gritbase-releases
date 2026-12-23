@@ -1,11 +1,11 @@
 {
-  "version": "0.5.13",
-  "pub_date": "2026-12-23T05:55:01.529Z",
-  "notes": "- Rutinas: Los ejercicios de la biblioteca se ven en video.\n- Rutinas: Cada ejercicio muestra qué músculos trabaja.\n- Rutinas: Cada rutina dice cuántas veces por semana va.\n- Clientes: El correo sale también para el cliente creado sin internet.\n- Clientes: Crear un cliente es más claro.\n- Tu cuenta: Mi cuenta va por secciones.\n- Ajustes: Nuevo modo Oscuro plus.\n- Toda la app: El aviso de novedades le sale a cada persona.",
+  "version": "0.5.15",
+  "pub_date": "2026-12-23T08:28:26.981Z",
+  "notes": "- Pagos: El reembolso avisa si no pudo quitar los días.\n- Pagos: Un aviso si el pago quedó sin confirmar.\n- Toda la app: El Historial cuenta los cambios con frases claras.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/ByManu3l/gritbase-releases/releases/download/desktop-v0.5.13/GritBase_0.5.13_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3ljcVhoYUpXSTN5V3B1c2QzUm9DQ1NIRWVQaUxsQjBzZjFxVHZOaCs4MmV5VkJndWNLZEk2cWU2c1YxZ1VnSmttTVZWbmlhWTBEdFpHUE1yeTJjUlZPdjBHOEZleWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA1MjY1CWZpbGU6R3JpdEJhc2VfMC41LjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTMKemZvSnJUdFZEZnl1TzBKVU9odTdOSUY5M0I5MGQ5eksvdmwxVlRDWGlnenVlYmgyOEU0L0VleUNJWEVKZTZ5Mnk2b21KRU1hazNnUCtBbEp6YU5ZQ2c9PQo="
+      "url": "https://github.com/ByManu3l/gritbase-releases/releases/download/desktop-v0.5.15/GritBase_0.5.15_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3ljcVhoYUpXSThFd2JHU1Uzdzk3KzMzdFVTVFpTRTllcTVST1F1OTY3T1pmNnJNTnBSU0pyOFQ4TWZvb0JzdjhEKzkxencrMnNpbWljaWdDSFZHQ1hzQm5WODhhY0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0NDY5CWZpbGU6R3JpdEJhc2VfMC41LjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTUKM1RwSTFrVm1pL0R1RENySjdmMXBVaHltczE2YmpTL2ZJUUhFTkJPYjViZS9MczdRY0ZaV09lSFJxVDlHMCtPWTFKVUN2dmhZRGdkMS84NkxVVTVFQkE9PQo="
     }
   }
 }
