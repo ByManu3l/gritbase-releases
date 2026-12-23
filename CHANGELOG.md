@@ -1,5 +1,19 @@
 # GritBase Desktop - historial de versiones
 
+## 0.5.13 - 2026-12-23
+
+- Rutinas: Los ejercicios de la biblioteca se ven en video.
+- Rutinas: Cada ejercicio muestra qué músculos trabaja.
+- Rutinas: Cada rutina dice cuántas veces por semana va.
+- Clientes: El correo sale también para el cliente creado sin internet.
+- Clientes: Crear un cliente es más claro.
+- Tu cuenta: Mi cuenta va por secciones.
+- Ajustes: Nuevo modo Oscuro plus.
+- Toda la app: El aviso de novedades le sale a cada persona.
+
+Commit fuente: bf9495186c5539747a25634dc926b55fbd0f4970
+
+
 ## 0.5.12 - 2026-12-16
 
 - Pagos: Te recordamos los cobros que dejaste pendientes.

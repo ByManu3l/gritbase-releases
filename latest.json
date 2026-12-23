@@ -1,11 +1,11 @@
 {
-  "version": "0.5.12",
-  "pub_date": "2026-12-16T20:50:48.185Z",
-  "notes": "- Pagos: Te recordamos los cobros que dejaste pendientes.\n- Asistencia: El QR de la entrada ya no sale vencido por la hora del equipo.\n- Pagos: Pagos abre aunque el internet no responda.\n- Pagos: Un pago pendiente suma el día que lo confirmas.\n- Inicio: Novedades ahora está solo en los tres puntos.\n- Toda la app: Las novedades quedan guardadas.\n- Tu cuenta: \"Olvidé mi contraseña\" con correo repetido.\n- Clientes: Enviar acceso a quien nunca ha entrado.\n- Clientes: Crear un cliente va paso a paso.\n- Pagos: Pases y entrenamientos cobrados otro día.",
+  "version": "0.5.13",
+  "pub_date": "2026-12-23T05:55:01.529Z",
+  "notes": "- Rutinas: Los ejercicios de la biblioteca se ven en video.\n- Rutinas: Cada ejercicio muestra qué músculos trabaja.\n- Rutinas: Cada rutina dice cuántas veces por semana va.\n- Clientes: El correo sale también para el cliente creado sin internet.\n- Clientes: Crear un cliente es más claro.\n- Tu cuenta: Mi cuenta va por secciones.\n- Ajustes: Nuevo modo Oscuro plus.\n- Toda la app: El aviso de novedades le sale a cada persona.",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/ByManu3l/gritbase-releases/releases/download/desktop-v0.5.12/GritBase_0.5.12_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3ljcVhoYUpXSTh3TllLeWIzc1B4ZjZwVDA2bjNGU0VFWTRxVG1ORVEwV1J5aG9Sazh1Ly85MUFGYisxU1B5b1gzRjhKdnErRlpmMGpXQVhzd05YZkFKTDFZSy9lWGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU0MjA5CWZpbGU6R3JpdEJhc2VfMC41LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTIKQURuT3lXRE9hOHlpWUYxckJzS3FXUEt0VGtZUHEvcnp4L2tIUFM1N2t3U2k2OFliQUNuVGdrK25OaTk0RTVBc0xLMTV1enI4dElkR1pkYURmOCtWQWc9PQo="
+      "url": "https://github.com/ByManu3l/gritbase-releases/releases/download/desktop-v0.5.13/GritBase_0.5.13_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUd3ljcVhoYUpXSTN5V3B1c2QzUm9DQ1NIRWVQaUxsQjBzZjFxVHZOaCs4MmV5VkJndWNLZEk2cWU2c1YxZ1VnSmttTVZWbmlhWTBEdFpHUE1yeTJjUlZPdjBHOEZleWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA1MjY1CWZpbGU6R3JpdEJhc2VfMC41LjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUuMTMKemZvSnJUdFZEZnl1TzBKVU9odTdOSUY5M0I5MGQ5eksvdmwxVlRDWGlnenVlYmgyOEU0L0VleUNJWEVKZTZ5Mnk2b21KRU1hazNnUCtBbEp6YU5ZQ2c9PQo="
     }
   }
 }
